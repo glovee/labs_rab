@@ -7,7 +7,7 @@
     python3 gps_orbit.py Brdc0020.25n 5 "2025-01-02 00:00:00"
 """
 import sys
-import math
+from pathlib import Path
 from datetime import datetime, timedelta
 
 import numpy as np
@@ -15,7 +15,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-GM = 3.986005e14            # м^3/с^2, WGS-84
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from gps_common import Orbit, geodetic, orbit_ecef
+
 OMEGA_E = 7.292115e-5       # рад/с, WGS-84
 PI = 3.1415926535898
 GPS_EPOCH = datetime(1980, 1, 6)
@@ -121,52 +123,14 @@ def sat_position(eph, t):
     """ECEF-координаты (м) спутника на момент t (datetime, шкала GPS)."""
     tk = (t - eph["toe_dt"]).total_seconds()        # время от Toe, c
 
-    A = eph["sqrtA"] ** 2
-    e = eph["e"]
-    n = math.sqrt(GM / A ** 3) + eph["dn"]          # скорректированное ср. движение
-    M = eph["M0"] + n * tk
-
-    E = M                                           # уравнение Кеплера
-    for _ in range(30):
-        E_new = M + e * math.sin(E)
-        if abs(E_new - E) < 1e-13:
-            E = E_new
-            break
-        E = E_new
-
-    sinE, cosE = math.sin(E), math.cos(E)
-    nu = math.atan2(math.sqrt(1 - e * e) * sinE, cosE - e)   # истинная аномалия
-    phi = nu + eph["omega"]                                   # аргумент широты
-
-    s2, c2 = math.sin(2 * phi), math.cos(2 * phi)
-    du = eph["Cuc"] * c2 + eph["Cus"] * s2
-    dr = eph["Crc"] * c2 + eph["Crs"] * s2
-    di = eph["Cic"] * c2 + eph["Cis"] * s2
-
-    u = phi + du
-    r = A * (1 - e * cosE) + dr
-    i = eph["i0"] + eph["IDOT"] * tk + di
-
-    xp, yp = r * math.cos(u), r * math.sin(u)
-    Om = eph["Omega0"] + (eph["OmegaDot"] - OMEGA_E) * tk - OMEGA_E * eph["Toe"]
-
-    x = xp * math.cos(Om) - yp * math.cos(i) * math.sin(Om)
-    y = xp * math.sin(Om) + yp * math.cos(i) * math.cos(Om)
-    z = yp * math.sin(i)
-    return np.array([x, y, z])
+    # Сохраняем округление скорости вращения из первой работы.
+    xyz, _ = orbit_ecef(Orbit.from_record(eph), tk, rotation=OMEGA_E)
+    return xyz
 
 
 def ecef_to_geodetic(x, y, z):
-    """ECEF -> (широта°, долгота°, высота м), WGS-84."""
-    a, f = 6378137.0, 1 / 298.257223563
-    e2 = f * (2 - f)
-    lon = np.arctan2(y, x)
-    p = np.hypot(x, y)
-    lat = np.arctan2(z, p * (1 - e2))
-    for _ in range(6):
-        N = a / np.sqrt(1 - e2 * np.sin(lat) ** 2)
-        h = p / np.cos(lat) - N
-        lat = np.arctan2(z, p * (1 - e2 * N / (N + h)))
+    """Широта и долгота в градусах для построения траектории."""
+    lat, lon, h = geodetic(x, y, z)
     return np.degrees(lat), np.degrees(lon), h
 
 

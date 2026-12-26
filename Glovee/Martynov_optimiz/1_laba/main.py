@@ -30,7 +30,7 @@ def gradient_descent(x0, h=0.01, eps=1e-8, max_iter=100000):
             break
         x = x - h * g
         history.append(x.copy())
-    return x, k, np.array(history)
+    return x, len(history) - 1, np.array(history)
 
 
 if __name__ == "__main__":
@@ -61,6 +61,9 @@ if __name__ == "__main__":
         plt.ylabel("x2")
         plt.legend()
         plt.title("Градиентный спуск, функция Химмельблау")
-        plt.savefig("grafiki/himmelblau_path.png", dpi=120)
+        from pathlib import Path
+        folder = Path(__file__).resolve().parent / "grafiki"
+        folder.mkdir(exist_ok=True)
+        plt.savefig(folder / "himmelblau_path.png", dpi=120)
     except ImportError:
         pass

@@ -1,0 +1,102 @@
+Collecting georinex
+  Obtaining dependency information for georinex from https://files.pythonhosted.org/packages/b9/68/6f0eec52016b3b54c5075a44c1dceee1f81651cf22ce1c7762be9b6f43d5/georinex-1.16.2-py3-none-any.whl.metadata
+  Downloading georinex-1.16.2-py3-none-any.whl.metadata (11 kB)
+Collecting matplotlib
+  Obtaining dependency information for matplotlib from https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl.metadata
+  Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl.metadata (80 kB)
+     -------------------------------------- 80.3/80.3 kB 636.6 kB/s eta 0:00:00
+Collecting python-dateutil (from georinex)
+  Obtaining dependency information for python-dateutil from https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl.metadata
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting numpy (from georinex)
+  Obtaining dependency information for numpy from https://files.pythonhosted.org/packages/d1/71/b1ce51834c21020d189332979d38ba7350eb6cd7ca8c8ec424a663b0ca6f/numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata
+  Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting xarray (from georinex)
+  Obtaining dependency information for xarray from https://files.pythonhosted.org/packages/c9/86/7b319474e87a4bfc5446363b6195b9177404d18c60e8cec036c99339f3d6/xarray-2026.12.0-py3-none-any.whl.metadata
+  Downloading xarray-2026.12.0-py3-none-any.whl.metadata (12 kB)
+Collecting hatanaka (from georinex)
+  Obtaining dependency information for hatanaka from https://files.pythonhosted.org/packages/06/6d/b160af5d7bb153ae923cc5cba7adbbce3964f60e0f3839d62b3e07baaa6f/hatanaka-2.8.1-py3-none-win_amd64.whl.metadata
+  Downloading hatanaka-2.8.1-py3-none-win_amd64.whl.metadata (4.5 kB)
+Collecting ncompress (from georinex)
+  Obtaining dependency information for ncompress from https://files.pythonhosted.org/packages/d8/50/30fc9d8beb581be15bc7802a0d7b6bb393508b47ac4733e5562f6cdcb683/ncompress-1.0.2-cp312-abi3-win_amd64.whl.metadata
+  Downloading ncompress-1.0.2-cp312-abi3-win_amd64.whl.metadata (3.7 kB)
+Collecting netcdf4 (from georinex)
+  Obtaining dependency information for netcdf4 from https://files.pythonhosted.org/packages/9b/bd/cdc49f5398531fa2943462425106bbf344915257a036d17940b1e5b945a6/netcdf4-1.7.6-cp312-cp312-win_amd64.whl.metadata
+  Downloading netcdf4-1.7.6-cp312-cp312-win_amd64.whl.metadata (1.8 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Obtaining dependency information for contourpy>=1.0.1 from https://files.pythonhosted.org/packages/50/a9/dab08786bb4d77ef9a046b3c1be923be4e73c5d07d91f5a54e8ea9b09e41/contourpy-1.4.0-cp312-cp312-win_amd64.whl.metadata
+  Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Obtaining dependency information for cycler>=0.10 from https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl.metadata
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Obtaining dependency information for fonttools>=4.28.2 from https://files.pythonhosted.org/packages/37/a4/c64ac8a6259a43b00e1690898d25df897cc6ccdd61b3336c49048ed7e5bc/fonttools-4.69.1-cp312-cp312-win_amd64.whl.metadata
+  Downloading fonttools-4.69.1-cp312-cp312-win_amd64.whl.metadata (150 kB)
+     -------------------------------------- 150.5/150.5 kB 1.0 MB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Obtaining dependency information for kiwisolver>=1.3.1 from https://files.pythonhosted.org/packages/6e/7c/7b210498f9f92e1cd7855f260fa69ef056881087b199ee20c208f0e4189a/kiwisolver-1.5.1-cp312-cp312-win_amd64.whl.metadata
+  Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib)
+  Obtaining dependency information for packaging>=20.0 from https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl.metadata
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib)
+  Obtaining dependency information for pillow>=9 from https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=3 (from matplotlib)
+  Obtaining dependency information for pyparsing>=3 from https://files.pythonhosted.org/packages/ec/8b/ce4d6756098c77d74e9a6d7c9c3f705d72c66f9e05f4af7a0305c6a2dbb3/pyparsing-3.3.4-py3-none-any.whl.metadata
+  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting tzdata (from python-dateutil->georinex)
+  Obtaining dependency information for tzdata from https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl.metadata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting importlib-resources (from hatanaka->georinex)
+  Obtaining dependency information for importlib-resources from https://files.pythonhosted.org/packages/8a/db/55a262f3606bebcae07cc14095338471ad7c0bbcaa37707e6f0ee49725b7/importlib_resources-7.1.0-py3-none-any.whl.metadata
+  Downloading importlib_resources-7.1.0-py3-none-any.whl.metadata (4.0 kB)
+Collecting cftime (from netcdf4->georinex)
+  Obtaining dependency information for cftime from https://files.pythonhosted.org/packages/38/e0/f31048d4bf363b4b71035f95f346b28060f90c81569d7261cfd3ee2a9a0a/cftime-1.6.7-cp311-abi3-win_amd64.whl.metadata
+  Downloading cftime-1.6.7-cp311-abi3-win_amd64.whl.metadata (9.1 kB)
+Collecting certifi (from netcdf4->georinex)
+  Obtaining dependency information for certifi from https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl.metadata
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas>=2.3 (from xarray->georinex)
+  Obtaining dependency information for pandas>=2.3 from https://files.pythonhosted.org/packages/c4/2f/df6247a8ae7aec2c14fe5adf0e423c0e66f72f9375e93bf96dde7f643699/pandas-3.1.2-cp312-cp312-win_amd64.whl.metadata
+  Downloading pandas-3.1.2-cp312-cp312-win_amd64.whl.metadata (16 kB)
+Downloading georinex-1.16.2-py3-none-any.whl (59 kB)
+   ---------------------------------------- 59.8/59.8 kB 786.6 kB/s eta 0:00:00
+Downloading matplotlib-3.11.2-cp312-cp312-win_amd64.whl (9.3 MB)
+   ---------------------------------------- 9.3/9.3 MB 3.1 MB/s eta 0:00:00
+Downloading contourpy-1.4.0-cp312-cp312-win_amd64.whl (234 kB)
+   ---------------------------------------- 234.1/234.1 kB 3.6 MB/s eta 0:00:00
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp312-cp312-win_amd64.whl (3.0 MB)
+   ---------------------------------------- 3.0/3.0 MB 3.2 MB/s eta 0:00:00
+Downloading kiwisolver-1.5.1-cp312-cp312-win_amd64.whl (70 kB)
+   ---------------------------------------- 70.7/70.7 kB ? eta 0:00:00
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+   ---------------------------------------- 12.6/12.6 MB 4.6 MB/s eta 0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+   ---------------------------------------- 140.0/140.0 kB 8.1 MB/s eta 0:00:00
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 5.3 MB/s eta 0:00:00
+Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+   ---------------------------------------- 124.8/124.8 kB ? eta 0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+   ---------------------------------------- 92.9/92.9 kB 5.2 MB/s eta 0:00:00
+Downloading hatanaka-2.8.1-py3-none-win_amd64.whl (55 kB)
+   ---------------------------------------- 55.3/55.3 kB ? eta 0:00:00
+Downloading ncompress-1.0.2-cp312-abi3-win_amd64.whl (50 kB)
+   ---------------------------------------- 50.7/50.7 kB ? eta 0:00:00
+Downloading netcdf4-1.7.6-cp312-cp312-win_amd64.whl (22.5 MB)
+   ---------------------------------------- 22.5/22.5 MB 6.4 MB/s eta 0:00:00
+Downloading xarray-2026.12.0-py3-none-any.whl (1.5 MB)
+   ---------------------------------------- 1.5/1.5 MB 6.5 MB/s eta 0:00:00
+Downloading pandas-3.1.2-cp312-cp312-win_amd64.whl (10.7 MB)
+   ---------------------------------------- 10.7/10.7 MB 7.9 MB/s eta 0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+   ---------------------------------------- 127.9/127.9 kB ? eta 0:00:00
+Downloading cftime-1.6.7-cp311-abi3-win_amd64.whl (540 kB)
+   --------------------------------------- 540.4/540.4 kB 17.1 MB/s eta 0:00:00
+Downloading importlib_resources-7.1.0-py3-none-any.whl (37 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+   --------------------------------------- 348.2/348.2 kB 21.1 MB/s eta 0:00:00
+Installing collected packages: tzdata, pyparsing, pillow, packaging, numpy, ncompress, kiwisolver, importlib-resources, fonttools, cycler, certifi, python-dateutil, hatanaka, contourpy, cftime, pandas, netcdf4, matplotlib, xarray, georinex
+Successfully installed certifi-2026.11.20 cftime-1.6.7 contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 georinex-1.16.2 hatanaka-2.8.1 importlib-resources-7.1.0 kiwisolver-1.5.1 matplotlib-3.11.2 ncompress-1.0.2 netcdf4-1.7.6 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 tzdata-2026.6 xarray-2026.12.0
